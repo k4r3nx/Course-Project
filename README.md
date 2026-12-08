@@ -1,4 +1,4 @@
-# Course-Porject
+# Course-Project
 Python Web Honeypot with Automated Log Analysis
 CYB 333 – Security Automation | Course Project
 Project Overview
