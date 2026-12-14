@@ -1,0 +1,7 @@
+CYB 333 demo: normal, unknown, and repeated /admin requests
+GET /                    -> HTTP 200
+GET /not-a-real-page     -> HTTP 404
+GET /admin               -> HTTP 200
+GET /admin               -> HTTP 200
+GET /admin               -> HTTP 200
+Done. Inspect logs/requests.jsonl and logs/alerts.jsonl.

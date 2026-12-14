@@ -1,0 +1,14 @@
+CYB 333 | Python Web Honeypot
+Listening on http://127.0.0.1:18080/
+Decoy admin page: /admin
+Request log: /mnt/data/CYB333_Final_Project/evidence/demo_logs/requests.jsonl
+Alert log: /mnt/data/CYB333_Final_Project/evidence/demo_logs/alerts.jsonl
+Detection: 3 /admin requests from one IP within 60 seconds
+Press Ctrl+C to stop. Localhost only; do not expose publicly.
+
+[REQUEST] 2026-12-13T07:43:15.690+00:00 127.0.0.1 GET / -> 200
+[REQUEST] 2026-12-13T07:43:15.692+00:00 127.0.0.1 GET /not-a-real-page -> 404
+[REQUEST] 2026-12-13T07:43:15.693+00:00 127.0.0.1 GET /admin -> 200
+[REQUEST] 2026-12-13T07:43:15.693+00:00 127.0.0.1 GET /admin -> 200
+[REQUEST] 2026-12-13T07:43:15.694+00:00 127.0.0.1 GET /admin -> 200
+[ALERT] 127.0.0.1 accessed /admin 3 times within 60s

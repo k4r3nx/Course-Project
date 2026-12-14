@@ -1,0 +1,1 @@
+{"client_ip": "127.0.0.1", "count_in_window": 3, "path": "/admin", "threshold": 3, "timestamp_utc": "2026-12-13T07:43:15.694+00:00", "type": "repeated_admin_requests", "window_seconds": 60.0}

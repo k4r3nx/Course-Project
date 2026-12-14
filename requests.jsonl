@@ -1,0 +1,5 @@
+{"client_ip": "127.0.0.1", "method": "GET", "path": "/", "status": 200, "timestamp_utc": "2026-12-13T07:43:15.690+00:00"}
+{"client_ip": "127.0.0.1", "method": "GET", "path": "/not-a-real-page", "status": 404, "timestamp_utc": "2026-12-13T07:43:15.692+00:00"}
+{"client_ip": "127.0.0.1", "method": "GET", "path": "/admin", "status": 200, "timestamp_utc": "2026-12-13T07:43:15.693+00:00"}
+{"client_ip": "127.0.0.1", "method": "GET", "path": "/admin", "status": 200, "timestamp_utc": "2026-12-13T07:43:15.693+00:00"}
+{"client_ip": "127.0.0.1", "method": "GET", "path": "/admin", "status": 200, "timestamp_utc": "2026-12-13T07:43:15.694+00:00"}
